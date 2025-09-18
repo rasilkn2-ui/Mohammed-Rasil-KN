@@ -1,0 +1,43 @@
+*{
+    margin:0;
+    padding: 0;
+}
+body{
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    background-color: #212529;
+}
+.icon{
+    color:#0ef(3, 102, 214, 0.3);
+    font-size: 25px;
+}
+.icon:hover{
+    font-size: 30px;
+    color: #fff;
+}
+.pic-img{
+  width: 14rem;
+  height: 15rem;
+  margin-left: 7rem;
+  border-radius: 50%;
+}
+.navhover:hover{
+  background-color:#0ef(3, 102, 214, 0.3);
+  border-radius: 16%;
+}
+#firstBTn{
+    background-color:#0ef(3, 102, 214, 0.3);
+}
+#firstBTn:hover{
+    background-color: #3d3d3d;
+    color:black;
+
+}
+.card:hover{
+    border: 1px solid beige;
+    box-shadow: 0px 0px 20px beige;
+}
+.card{
+    border: 10px solid rgb(154, 211, 215)(3, 102, 214, 0.3);
+}
+
